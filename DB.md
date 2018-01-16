@@ -1,4 +1,4 @@
-![](https://i.imgur.com/PQFz6KW.png)
+![](https://i.imgur.com/1Fok0UY.png)
 
 # Confirm
 Table 'Confirm' uses for confirming email and for forgot pass action.
