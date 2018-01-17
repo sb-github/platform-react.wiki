@@ -41,10 +41,38 @@ The table contains the count of vacancies for a certain period of time. This tab
 * **id** – unique key
 * **skill_id** – unique key for table Skills, needed to bind tables
 * **last_count_vacancy** – count of vacancies for skill
-# Confirm
-Table 'Confirm' uses for confirming email and for forgot pass action.
-Contains:
-- **id**
-- **user_id** for linking to user table
-- **token** it's unique key for security
-- **type** for action (confirming email and forgot pass)
+# Confirms
+This table used for confirming email and for forgot pass action. Table consist of:
+* **id** - unique key
+* **user_id** - for binding to user in Users table
+* **token** - it's unique key for security
+* **type** - type of action (confirming email and forgot pass)
+# Progress
+Table for tracking user progress. It has next fields:
+* **id** - unique key
+* **user_id** - for linking to user in Users table
+* **material_id** - for binding to material in Materials table
+* **status** - check status of user activity
+# Materials
+Table contains educational material for some skill. Table consist of:
+* **id** - unique key
+* **skill_id** - for binding to skill in Skills table
+* **text** - material
+* **title** - title of material
+# Groups
+Table used like a folder for one direction skills. This table have next fields:
+* **id** - unique key
+* **title** - title of group
+* **image** - icon of group
+# Groups_skills
+This is intermediate table which bind tables Groups and Skills. Table consist of:
+* **id** - unique key
+* **group_id** - for binding to group in Groups table
+* **skill_id** - for binding to skill in Skills table
+* **subgroup** - 
+# Dependences
+The table uses for building graph. It set dependences with skills. Table contains of:  
+* **id** - unique key
+* **skill_id** - for binding to skill in Skills table
+* **depend_skill** - for binding to dependent skill in Skills table
+* **weight** - 
