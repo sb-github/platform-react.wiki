@@ -1,4 +1,4 @@
-![](https://i.imgur.com/1Fok0UY.png)
+![](https://i.imgur.com/6w1trd9.png)
 
 # Users
 Table needed to store all data related with users. And this table contains:
@@ -70,9 +70,3 @@ This is intermediate table which bind tables Groups and Skills. Table consist of
 * **group_id** - for binding to group in Groups table
 * **skill_id** - for binding to skill in Skills table
 * **subgroup** - an additional subgroup that has a narrower direction
-# Dependences
-The table uses for building graph. It set dependences with skills. Table contains of:  
-* **id** - unique key
-* **skill_id** - for binding to skill in Skills table
-* **depend_skill** - for binding to dependent skill in Skills table
-* **weight** - some abstract weight
