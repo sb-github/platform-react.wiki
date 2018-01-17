@@ -69,10 +69,10 @@ This is intermediate table which bind tables Groups and Skills. Table consist of
 * **id** - unique key
 * **group_id** - for binding to group in Groups table
 * **skill_id** - for binding to skill in Skills table
-* **subgroup** - 
+* **subgroup** - an additional subgroup that has a narrower direction
 # Dependences
 The table uses for building graph. It set dependences with skills. Table contains of:  
 * **id** - unique key
 * **skill_id** - for binding to skill in Skills table
 * **depend_skill** - for binding to dependent skill in Skills table
-* **weight** - 
+* **weight** - some abstract weight
