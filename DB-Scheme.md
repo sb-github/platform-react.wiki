@@ -1,4 +1,4 @@
-![](https://i.imgur.com/oLi4npC.png)
+![](https://i.imgur.com/dldtO0s.png)
 
 # Users
 This table stores all data related to users. It contains:
@@ -70,14 +70,14 @@ Table contains educational material for each skill. Table consist of:
 * **skill_id** - for binding to skill in Skills table;
 * **text** - material;
 * **title** - title of material.
-# Groups
+# Directions
 Table used like a folder for one direction skills. This table have next fields:
 * **id** - unique key;
-* **title** - group's title;
-* **image** - group's icon;
-# Groups_skills
-This is intermediate table which bind tables Groups and Skills. Table consist of:
+* **title** - direction's title;
+* **image** - direction's icon;
+* **parent_direction** - id parent direction;
+# Directions_Skills
+This is intermediate table which bind tables Directions and Skills. Table consist of:
 * **id** - unique key;
-* **group_id** - for binding to group in Groups table;
+* **group_id** - for binding to direction or sub direction in Groups table;
 * **skill_id** - for binding to skill in Skills table;
-* **subgroup** - an additional subgroup that has a narrower direction.
