@@ -1,4 +1,4 @@
-![](https://i.imgur.com/6w1trd9.png)
+![](https://i.imgur.com/oLi4npC.png)
 
 # Users
 This table stores all data related to users. It contains:
@@ -36,11 +36,22 @@ This is intermediate table which bind tables Users and Skills. Table consist of:
 * **id** – unique key;
 * **user_id** – unique key for table Users, needed to bind tables;
 * **skill_id** – unique key for table Skills, needed to bind tables.
-# Vacancy_Number
-The table contains the count of vacancies for a certain period of time. This table has next fields: 
+# Graph_Skill
+The table contains the data needed to create graph of dependent skills. This table has next fields: 
 * **id** – unique key;
-* **skill_id** – unique key for table Skills, needed to bind tables;
-* **last_count_vacancy** – count of vacancies for skill.
+* **parent_skill** – unique key for parent skill, needed to bind tables;
+* **related_skill** – unique key for realted skill, needed to bind tables;
+* **weight** – count of vacancies for skill.
+* **last_date** – count of connections for skills.
+# Graph_Skill_Vacancies
+The table contains the data needed to bind graph of skills with vacancy links. This table has next fields: 
+* **id** – unique key;
+* **graph_skill_id** – unique key for graph skill, needed to bind tables;
+* **vacancy_id** – unique key for vacancy, needed to bind tables;
+# Vacancies
+The table needed to store data about vacancies. This table has next fields: 
+* **id** – unique key;
+* **link** – url link for vacancy;
 # Confirms
 This table used for confirming email and for forgot password action. Table consist of:
 * **id** - unique key;
